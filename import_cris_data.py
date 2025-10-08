@@ -271,7 +271,7 @@ def clean_cris_dataset(data, centroid=None, ref_channel=None,
 
 def bin_cris_dataset(data, scan, mass, precise_mass, binsize=50,
                      spectrum_to_bin='opo', frequency_multiplier=1,
-                     pdl=False, wavenumber_limit=200,
+                     pdl=False, wavenumber_limit=11600,
                      tof_lower=0, tof_upper=1000, tof_binsize=0.1,
                      apply_tof_gate=False, plot_tof=False,
                      export_tof=False, voltage_scanning=False,
